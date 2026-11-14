@@ -73,11 +73,16 @@ My academic and private interests center on quantitative finance and algorithmic
 <p>
   <a href="https://openai.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" /></a>
   <a href="https://www.anthropic.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Anthropic-FF5D01?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" /></a>
-  <a href="https://www.deepmind.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/DeepMind-00796B?style=for-the-badge&logo=deepmind&logoColor=white" alt="DeepMind" /></a>
+  <a href="https://deepmind.google/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/DeepMind-00796B?style=for-the-badge&logo=googledeepmind&logoColor=white" alt="DeepMind" /></a>
   <a href="https://www.deepseek.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
   <a href="https://cline.bot/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Cline-18181B?style=for-the-badge&logo=cline&logoColor=white" alt="Cline" /></a>
-  <a href="https://www.modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="Model Context Protocol" /></a>
+  <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="Model Context Protocol" /></a>
   <a href="https://www.langchain.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangChain-22C55E?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /></a>
+  <a href="https://www.langchain.com/langgraph" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /></a>
+  <a href="https://ai.pydantic.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pydantic_AI-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic AI" /></a>
+  <a href="https://docs.vllm.ai/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/vLLM-F59E0B?style=for-the-badge&logoColor=white" alt="vLLM" /></a>
+  <a href="https://huggingface.co/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="https://ollama.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></a>
 </p>
 
 #### DevOps & Tooling
