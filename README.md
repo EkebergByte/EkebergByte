@@ -14,17 +14,6 @@
   <img src="https://streak-stats.demolab.com?user=EkebergByte&theme=light&hide_border=false&border=dddddd&background=ffffff&ring=0077b5&fire=0044cc&currStreakLabel=333333&sideNums=333333&dates=666666&currStreakNum=0044cc&v=20260928" alt="EkebergByte's streak">
 </p>
 
-<p align="center">
-  <i style="
-    color:#0044cc;
-    font-family:'Share Tech Mono', monospace;
-    font-size: 17px;
-    letter-spacing: 0.8px;
-  ">
-    "Between stochastic chaos and neural order lies the code that makes the future."
-  </i>
-</p>
-
 ---
 
 ### 🚀 EkebergByte: Mathematics, Quant Finance & Agentic AI
