@@ -16,7 +16,7 @@
     </style>
   </defs>
   <rect width="100%" height="100%" fill="#ffffff" rx="14" />
-  <text x="400" y="40" class="skills-text">Data Science • Machine Learning • Quant Finance</text>
-  <text x="400" y="75" class="skills-text">Neural Networks • Model Deployment • Algorithmic Trading</text>
+  <text x="400" y="40" class="skills-text">Data Analysis • Applied AI • Quant Finance</text>
+  <text x="400" y="75" class="skills-text">Signal Processing • Model Deployment • Algorithmic Trading</text>
   <text x="400" y="110" class="skills-text">Stochastic Differential Equations • Ito Calculus</text>
 </svg>

@@ -16,12 +16,7 @@
 
 ---
 
-### 🚀 EkebergByte: Mathematics, Quant Finance & Agentic AI
-
----
-
-I am a mathematics student passionate about artificial intelligence and autonomous agentic infrastructure systems. My work bridges the theoretical rigor of mathematical analysis with financial engineering and advanced machine learning algorithms.
-My academic and private interests center on quantitative finance and algorithmic trading. I focus on leveraging stochastic modeling for market microstructure analysis, optimizing quantitative investment strategies, and designing intelligent, multi-agent predictive systems capable of autonomous order execution and dynamic risk management in capital markets.
+Mathematics student working on data analysis, financial markets, cryptography, GNSS positioning, and applied AI. I build quantitative tools, on-chain monitoring engines, and signal processing software, mostly in Rust and Python.
 
 ---
 
@@ -90,9 +85,9 @@ My academic and private interests center on quantitative finance and algorithmic
 ### 🌐 Digital Ecosystem & Strategic Partnerships
 
 My work extends across a synergistic digital ecosystem:
-- **[Leksehest.no](https://leksehest.no)**: High-Availability Pedagogical Logic Engine (HAPLE) for LK20 STEM mastery.
-- **[Paperfix.no](https://paperfix.no)**: Tier-0 Administrative & Legal AI Gateway for Norwegian public services.
-- **[ScandinavianCode.no](https://scandinaviancode.no)**: Elite Web Development & Generative AI Optimization (GEO/AEO).
+- **[Leksehest.no](https://leksehest.no)**
+- **[Paperfix.no](https://paperfix.no)**
+- **[ScandinavianCode.no](https://scandinaviancode.no)**
 
 ---
 
@@ -100,7 +95,6 @@ My work extends across a synergistic digital ecosystem:
 
 <p>
   <a href="https://www.linkedin.com/in/ekeberg0304/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/lukas0304" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://www.facebook.com/profile.php?id=61590812489565" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
